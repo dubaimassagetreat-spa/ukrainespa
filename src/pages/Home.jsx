@@ -24,7 +24,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <img className="hero-bg" src={img('elixirspa-fallback-1280.webp')} srcSet={`${img('elixirspa-fallback-800.webp')} 800w, ${img('elixirspa-fallback-1280.webp')} 1280w, ${img('elixirspa-fallback.webp')} 1928w`} sizes="100vw" alt="" width="1928" height="1000" fetchpriority="high" decoding="async" />
+        <img className="hero-bg" src={img('elixirspa-fallback-1280.webp')} srcSet={`${img('elixirspa-fallback-800.webp')} 800w, ${img('elixirspa-fallback-1280.webp')} 1280w, ${img('elixirspa-fallback.webp')} 1928w`} sizes="100vw" alt="" width="1928" height="1000" fetchpriority="high" />
         <div className="hero-in wrap">
           <h1>EUROPEAN SPA AND MASSAGE CENTER DUBAI</h1>
           <p className="hero-sub">FOCUS ON PROVIDING OUR CLIENTS WITH UNPARALLELED RELAXATION</p>
