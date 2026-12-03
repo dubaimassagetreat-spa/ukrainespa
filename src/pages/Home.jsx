@@ -23,7 +23,8 @@ export default function Home() {
   const [gift, setGift] = useState(false);
   return (
     <>
-      <section className="hero" style={{ backgroundImage: `url(${img('elixirspa-fallback.webp')})` }}>
+      <section className="hero">
+        <img className="hero-bg" src={img('elixirspa-fallback-1280.webp')} srcSet={`${img('elixirspa-fallback-800.webp')} 800w, ${img('elixirspa-fallback-1280.webp')} 1280w, ${img('elixirspa-fallback.webp')} 1928w`} sizes="100vw" alt="" width="1928" height="1000" fetchpriority="high" decoding="async" />
         <div className="hero-in wrap">
           <h1>EUROPEAN SPA AND MASSAGE CENTER DUBAI</h1>
           <p className="hero-sub">FOCUS ON PROVIDING OUR CLIENTS WITH UNPARALLELED RELAXATION</p>
@@ -40,7 +41,7 @@ export default function Home() {
           <p>Give the gift of relaxation and rejuvenation with our gift certificates today!</p>
           <button className="btn" onClick={() => setGift(true)}>BUY NOW</button>
         </div>
-        <img className="rounded" src={img('elixirspa_cerificate.png')} alt="elixirspa_cerificate" width="875" height="920" loading="lazy" />
+        <img className="rounded" src={img('elixirspa_cerificate-600.webp')} alt="Elixir SPA gift certificate" width="600" height="631" loading="lazy" />
       </section>
 
       <section className="section wrap" id="services">
@@ -102,7 +103,7 @@ export default function Home() {
 
       <section className="section wrap split" id="contacts">
         <div>
-          <h5 className="title-sm">Contacts</h5>
+          <h4 className="title-sm">Contacts</h4>
           <ContactList />
         </div>
         <iframe

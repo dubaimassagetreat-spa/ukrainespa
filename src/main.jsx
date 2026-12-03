@@ -2,6 +2,12 @@ import React from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import App from './App.jsx';
+import '@fontsource/dm-sans/latin-400.css';
+import '@fontsource/dm-sans/latin-500.css';
+import '@fontsource/dm-sans/latin-700.css';
+import '@fontsource/syne/latin-500.css';
+import '@fontsource/syne/latin-600.css';
+import '@fontsource/syne/latin-700.css';
 import './styles.css';
 
 const root = document.getElementById('root');

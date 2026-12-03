@@ -74,6 +74,7 @@ export function headTags(pathname) {
   ].filter(Boolean);
 
   if (norm(pathname) === '/') {
+    tags.push(`<link rel="preload" as="image" href="/wp-content/uploads/2025/08/elixirspa-fallback-1280.webp" imagesrcset="/wp-content/uploads/2025/08/elixirspa-fallback-800.webp 800w, /wp-content/uploads/2025/08/elixirspa-fallback-1280.webp 1280w, /wp-content/uploads/2025/08/elixirspa-fallback.webp 1928w" imagesizes="100vw" fetchpriority="high" />`);
     const ld = {
       '@context': 'https://schema.org',
       '@type': 'DaySpa',

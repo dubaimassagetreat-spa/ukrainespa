@@ -30,7 +30,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="wrap footer-grid">
         <div>
-          <img className="footer-logo" src={site.logo} alt="elixirspa_logo" width="600" height="200" loading="lazy" />
+          <img className="footer-logo" src={site.logoWeb} alt="elixirspa_logo" width="360" height="120" loading="lazy" />
           <div className="socials">
             <a href={site.facebook} target="_blank" rel="nofollow noopener">Facebook</a>
             <a href={site.instagram} target="_blank" rel="nofollow noopener">Instagram</a>
@@ -38,7 +38,7 @@ export default function Footer() {
           </div>
         </div>
         <div>
-          <h6>Quick Links</h6>
+          <p className="footer-h">Quick Links</p>
           <List
             items={[
               ['Home', '/'],
@@ -53,11 +53,11 @@ export default function Footer() {
           />
         </div>
         <div>
-          <h6>Massages</h6>
+          <p className="footer-h">Massages</p>
           <List items={colA} />
         </div>
         <div>
-          <h6>Massages</h6>
+          <p className="footer-h">Massages</p>
           <List items={colB} />
         </div>
       </div>

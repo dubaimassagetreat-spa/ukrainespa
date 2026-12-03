@@ -24,6 +24,7 @@ export const site = {
   hours: '10:00 AM - 03:00 AM',
   uploads: '/wp-content/uploads/2025/08/',
   logo: '/wp-content/uploads/2025/08/elixirspa_logo_600.png',
+  logoWeb: '/wp-content/uploads/2025/08/elixirspa_logo_360.webp',
   ogImage: '/wp-content/uploads/2025/08/elixirspa_logo_bg.png',
 };
 

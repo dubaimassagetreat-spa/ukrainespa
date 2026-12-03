@@ -20,7 +20,7 @@ export default function Header() {
       </div>
       <div className="wrap nav-in">
         <Link to="/" className="logo">
-          <img src={site.logo} alt={site.name} width="600" height="200" />
+          <img src={site.logoWeb} alt={site.name} width="360" height="120" fetchpriority="high" />
         </Link>
         <nav className={open ? 'nav open' : 'nav'}>
           <ul>

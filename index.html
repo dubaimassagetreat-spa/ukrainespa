@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!--app-head-->
     <link rel="icon" href="/wp-content/uploads/2025/08/cropped-elixir_favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P2KDSGT');</script>
-    <!-- Google tag (GA4 G-NHGB3NX13D via Google tag GT-MKTRR5, as set up in Site Kit) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-MKTRR5"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GT-MKTRR5');</script>
+    <!-- Google Tag Manager GTM-P2KDSGT + Google tag GT-MKTRR5 (GA4 G-NHGB3NX13D).
+         dataLayer starts at once so nothing is lost; the scripts load on the first
+         interaction or 4 s after page load, to keep them off the critical path. -->
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GT-MKTRR5');dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+(function(){var done=false,ev=['scroll','pointerdown','touchstart','keydown','mousemove'];function add(src){var j=document.createElement('script');j.async=true;j.src=src;document.head.appendChild(j);}
+function load(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,load,{passive:true});});add('https://www.googletagmanager.com/gtm.js?id=GTM-P2KDSGT');add('https://www.googletagmanager.com/gtag/js?id=GT-MKTRR5');}
+ev.forEach(function(e){addEventListener(e,load,{passive:true,once:true});});addEventListener('load',function(){setTimeout(load,4000);});})();</script>
   </head>
   <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P2KDSGT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>

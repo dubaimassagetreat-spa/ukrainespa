@@ -8,7 +8,13 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const { render, routes, headTags } = await import(pathToFileURL(path.join(root, 'dist-server/entry-server.js')).href);
 
-const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
+// Preload the two fonts used above the fold (body text and headings).
+const fonts = fs.readdirSync(path.join(dist, 'assets'))
+  .filter((f) => /^(dm-sans-latin-400|syne-latin-600)-normal-.*\.woff2$/.test(f))
+  .map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`)
+  .join('\n    ');
+const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
+  .replace('<!--app-head-->', '<!--app-head-->\n    ' + fonts);
 const page = (url) =>
   template.replace('<!--app-head-->', headTags(url)).replace('<!--app-html-->', render(url));
 

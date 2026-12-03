@@ -35,7 +35,7 @@ export default function Service() {
         </div>
       </section>
       <section className="section wrap">
-        <h3 className="title">OUR SPA AND MASSAGE PACKAGES</h3>
+        <h2 className="title">OUR SPA AND MASSAGE PACKAGES</h2>
         <ul className="pill-list">
           {others.concat(services.filter((x) => x.slug !== s.slug).slice(3)).map((x) => (
             <li key={x.slug}><Link to={servicePath(x.slug)}>{x.title}</Link></li>
